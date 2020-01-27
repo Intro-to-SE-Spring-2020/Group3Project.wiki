@@ -7,4 +7,5 @@ January 27,2020: (1h 50min: 110 mins)
 User Stories.
 Decided user stories.
 Reviewed pull requests.
-Posted issues, and even completed one.
+Posted issues, and completed one.
+We also set up Flask.
