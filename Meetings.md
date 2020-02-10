@@ -11,13 +11,13 @@ Posted issues, and completed one.
 We also set up Flask.
 
 February 3, 2020: (1h 50min: 110 mins)
-Thought of concepts for diagrams
-Basic overview of how our processes are linked together
-Went over basic tutorials for using the flask infrastructure
-Talked with TA about requirements
+Thought of concepts for diagrams.
+Basic overview of how our processes are linked together.
+Went over basic tutorials for using the flask infrastructure.
+Talked with TA about requirements.
 
-February 10, 2020(1h 50min: 110 mins)
-Worked on class diagram
-Worked on sequence diagram
-Looked at entity relationship diagrams
-Began working on login code
+February 10, 2020: (1h 50min: 110 mins)
+Worked on class diagram.
+Worked on sequence diagram.
+Looked at entity relationship diagrams.
+Began working on login code.
