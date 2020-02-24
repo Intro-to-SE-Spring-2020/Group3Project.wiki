@@ -21,3 +21,10 @@ Worked on class diagram.
 Worked on sequence diagram.
 Looked at entity relationship diagrams.
 Began working on login code.
+
+February 17, 2020: (1h 50min: 110 mins)
+Finished the login and register code
+Completed class diagram
+Cloned and pushed edits using Git
+
+February 24, 2020: (1h 50min: 110 mins)
