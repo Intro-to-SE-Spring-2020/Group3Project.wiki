@@ -1,1 +1,1 @@
-![](https://github.com/Intro-to-SE-Spring-2020/Group3Project/blob/master/rough%20class%20diagram.jpg?raw=true)
+![](https://github.com/Intro-to-SE-Spring-2020/Group3Project/blob/master/Images/rough%20class%20diagram.jpg?raw=true)
