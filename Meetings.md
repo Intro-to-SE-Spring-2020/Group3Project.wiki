@@ -19,12 +19,16 @@ Talked with TA about requirements.
 February 10, 2020: (1h 50min: 110 mins)
 Worked on class diagram.
 Worked on sequence diagram.
-Looked at entity relationship diagrams.
+Looked at entity-relationship diagrams.
 Began working on login code.
 
 February 17, 2020: (1h 50min: 110 mins)
-Finished the login and register code
-Completed class diagram
-Cloned and pushed edits using Git
+Finished the login and register code.
+Completed class diagram.
+Cloned and pushed edits using Git.
 
 February 24, 2020: (1h 50min: 110 mins)
+Created a sequence diagram for following a user.
+Implemented test button for liking a post.
+Added liking, posting, and following sequence diagrams to the Wiki page.
+Added class diagram to the Wiki page.
