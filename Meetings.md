@@ -32,3 +32,8 @@ Created a sequence diagram for following a user.
 Implemented test button for liking a post.
 Added liking, posting, and following sequence diagrams to the Wiki page.
 Added class diagram to the Wiki page.
+
+March 2, 2020
+Worked on like feature
+Explored options for updating a database through code
+Created the base milestone for sprint 4
