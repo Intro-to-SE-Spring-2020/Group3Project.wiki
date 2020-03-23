@@ -38,3 +38,9 @@
 * Worked on like feature.
 * Explored options for updating a database through code.
 * Created the base milestone for Sprint 4.
+
+
+###  March 23, 202 (1h 50 min: 110 mins)
+*
+* Link for meeting 
+* https://msstate.webex.com/join/ju123
