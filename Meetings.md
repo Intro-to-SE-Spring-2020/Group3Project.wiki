@@ -41,6 +41,6 @@
 
 
 ###  March 23, 202 (1h 50 min: 110 mins)
-*
-* Link for meeting 
-* https://msstate.webex.com/join/ju123
+* Worked on follow feature. 
+* Meeting conducted online.
+* Link for webex meeting: https://msstate.webex.com/join/ju123
