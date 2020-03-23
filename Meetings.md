@@ -40,7 +40,7 @@
 * Created the base milestone for Sprint 4.
 
 
-###  March 23, 202 (1h 50 min: 110 mins)
+###  March 23, 2020 (1h 50 min: 110 mins)
 * Worked on follow feature. 
 * Meeting conducted online.
 * Link for webex meeting: https://msstate.webex.com/join/ju123
