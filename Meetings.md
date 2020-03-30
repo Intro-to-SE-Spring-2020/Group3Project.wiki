@@ -44,3 +44,8 @@
 * Worked on follow feature. 
 * Meeting conducted online.
 * Link for webex meeting: https://msstate.webex.com/join/ju123
+
+
+###  March 30, 2020 (1h 50 min: 110 mins)
+* Follow functionality added
+* Like page redirect changed
