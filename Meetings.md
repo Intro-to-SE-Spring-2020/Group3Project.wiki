@@ -54,3 +54,7 @@
 * Talk about end of project
 * Finalizing additional features.
 
+### April 13, 2020 (1h 50 min: 110 mins)
+* Link for webex meeting: https://msstate.webex.com/join/ju123
+* Implementing Continuous Integration
+* Added user stories for extra features.
